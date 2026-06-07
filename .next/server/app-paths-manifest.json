@@ -1,5 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/icon/[[...__metadata_id__]]/route": "app/icon/[[...__metadata_id__]]/route.js",
-  "/opengraph-image/[[...__metadata_id__]]/route": "app/opengraph-image/[[...__metadata_id__]]/route.js"
-}
